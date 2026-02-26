@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reading Room Catalogue</title>
+
+  <style>
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      margin: 30px auto;
+      max-width: 900px;
+      padding: 0 15px;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    select, input {
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .book {
+      border: 1px solid #eee;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .author {
+      color: #666;
+      font-size: 0.95em;
+    }
+
+    .shelf {
+      margin-top: 8px;
+      font-size: 0.9em;
+      background: #f3f3f3;
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .count {
+      margin-bottom: 15px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>📚 Reading Room Catalogue</h2>
+
+  <div class="controls">
+    <select id="shelf"></select>
+    <input id="search" placeholder="Search by title or author..." />
+  </div>
+
+  <div class="count" id="count"></div>
+
+  <div id="bookList"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
